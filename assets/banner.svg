@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t">
+  <title id="t">Emanuel Rodrigues, back-end com Java e Spring Boot</title>
+  <rect width="1280" height="360" rx="18" fill="#10291f"/>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="150" font-size="80" font-weight="700" letter-spacing="-2" fill="#f1f7f2">Emanuel</text>
+    <text x="64" y="232" font-size="80" font-weight="700" letter-spacing="-2" fill="#f1f7f2">Rodrigues</text>
+    <text x="66" y="292" font-size="32" fill="#8fd694">Back-end com Java e Spring Boot</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="24">
+    <rect x="664" y="44" width="568" height="272" rx="12" fill="#081811"/>
+    <text x="696" y="94" fill="#f1f7f2"><tspan fill="#ffb454" font-weight="700">GET</tspan> /devs/emanuel</text>
+    <text x="1200" y="94" text-anchor="end" fill="#8fd694">200 OK</text>
+    <path d="M664 120H1232" stroke="#1f4635" stroke-width="2"/>
+    <g fill="#b9cfc0" xml:space="preserve">
+      <text x="696" y="160">{</text>
+      <text x="724" y="194">"linguagem": <tspan fill="#8fd694">"Java"</tspan>,</text>
+      <text x="724" y="228">"framework": <tspan fill="#8fd694">"Spring Boot"</tspan>,</text>
+      <text x="724" y="262">"banco": <tspan fill="#8fd694">"PostgreSQL"</tspan></text>
+      <text x="696" y="296">}</text>
+    </g>
+  </g>
+</svg>

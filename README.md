@@ -1,23 +1,42 @@
-### Olá! eu sou Emanuel Rodrigues 👋
+<p>
+  <img src="./assets/banner.svg" alt="Emanuel Rodrigues, back-end com Java e Spring Boot" width="100%">
+</p>
 
+Olá! Eu sou Emanuel Rodrigues 👋
 
-[![instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/emanuel_rodrigues5/) 
-[![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emanuel-rodrigues-4a76361b1/)
+Meu foco é back-end com **Java e Spring Boot**: APIs REST com autenticação, banco de dados versionado e documentação. Também trabalho com **Angular e TypeScript** no front-end e gosto de integrar IA aos projetos.
 
-![emanuel GitHub stats](https://github-readme-stats.vercel.app/api?username=Emanueldiv1&show_icons=true&theme=dark)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/emanuel-rodrigues-4a76361b1/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/emanuel_rodrigues5/)
 
-## Tecnologias que eu uso no meu dia 
+## Projetos em destaque
 
-<div style=" display: inline_block"><br/>
-  
-  <img aling="center" alt="html" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  
-  <img aling="center" alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  
-   <img aling="center" alt="css" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  
-   <img aling="center" alt="css" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  
-   <img aling="center" alt="css" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
-  
-</div>
+| Projeto | Sobre |
+| :-- | :-- |
+| **[MovieFlix](https://github.com/Emanueldiv1/MovieFlix)** | API de catálogo de filmes, com login por JWT e busca por categoria ou streaming<br><sub>Spring Security · PostgreSQL · Flyway · Swagger</sub> |
+| **[MagicFridgeAI](https://github.com/Emanueldiv1/MagicFridgeAI)** | Sugere receitas com IA a partir dos alimentos que você tem na geladeira<br><sub>Spring WebFlux · Gemini API · Thymeleaf · H2</sub> |
+| **TCC Master**<br>[API](https://github.com/Emanueldiv1/Project_TccMaster) · [Front-end](https://github.com/Emanueldiv1/front_TCC_Master) | Gestão de TCCs para alunos, orientadores e coordenadores, com chat em tempo real e assistente de IA<br><sub>Spring Boot · WebSocket · Angular · PostgreSQL</sub> |
+| **[Cadastro de Ninjas](https://github.com/Emanueldiv1/CadastroDeNinja)** | Cadastro de ninjas e missões, com API REST e interface web (curso Java10x)<br><sub>Spring Boot · Thymeleaf · PostgreSQL · Docker</sub> |
+
+## Tecnologias
+
+**Back-end**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+**Front-end**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+
+**Banco de dados e ferramentas**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
